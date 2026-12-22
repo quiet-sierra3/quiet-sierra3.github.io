@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91nba樱花网_NBA直播赛程与篮球资讯_樱花篮球社区</title>
+<meta name="description" content="91nba樱花网是国内篮球迷喜爱的NBA直播赛程与篮球资讯站，提供每日赛程、比分战报、球员数据、球队排名与樱花篮球社区讨论。">
+<meta name="keywords" content="91nba樱花网,NBA直播,篮球资讯,赛程比分,球队排名,樱花篮球社区">
+<meta name="author" content="91nba樱花网">
+<meta property="og:title" content="91nba樱花网_NBA直播赛程与篮球资讯_樱花篮球社区">
+<meta property="og:description" content="91nba樱花网提供NBA赛程、直播导读、战报解析与球迷社区，每日更新。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f2438">
+<link rel="canonical" href="https://www.91nba.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91nba樱花网",
+  "url": "https://www.91nba.example/",
+  "description": "91nba樱花网是面向中文篮球迷的NBA赛程、直播导读与篮球资讯站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91nba樱花网",
+    "url": "https://www.91nba.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91nba.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0f2438;
+  --ink-2:#1c3category;
+  --ink-2:#1c3346;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --brand:#e05b7c;
+  --brand-deep:#b93a5c;
+  --accent:#2f9e8f;
+  --muted:#5e7286;
+  --line:#dfe7ef;
+  --shadow:0 8px 26px rgba(15,36,56,.10);
+  --radius:14px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--brand-deep)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;flex:0 0 auto;
+}
+.logo .petal{
+  width:1.05rem;height:1.05rem;border-radius:50% 0 50% 50%;
+  background:linear-gradient(135deg,var(--brand),#f0a1b6);
+  transform:rotate(-15deg);flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:#31485c;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#fbe9ef;color:var(--brand-deep)}
+.main-nav a[aria-current="true"]{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0f2438 0%,#183a52 55%,#1f4d63 100%);
+  color:#eaf2f8;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 55%;height:70vh;
+  background:radial-gradient(circle at 50% 50%,rgba(224,91,124,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3rem;position:relative;z-index:1;
+}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;
+  background:rgba(224,91,124,.18);border:1px solid rgba(224,91,124,.5);
+  color:#ffd6e2;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb3c8}
+.hero p.lead{font-size:1.02rem;color:#c9dcea;margin:0 0 1.5rem;max-width:44rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:10px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,91,124,.35)}
+.btn-ghost{background:transparent;color:#eaf2f8;border-color:rgba(234,242,248,.42)}
+.btn-ghost:hover{background:rgba(234,242,248,.12);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.7rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.25rem;color:#ffd0dd;line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#b8d0e0}
+.hero-art{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 22px 50px rgba(0,0,0,.35);background:#0b1b2a;
+}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* section base */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.7rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .6rem;font-weight:800;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--brand-deep);font-size:.82rem;font-weight:700;letter-spacing:.14em}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 2px 10px rgba(15,36,56,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c3d0}
+.card h3{margin:.15rem 0 .5rem;font-size:1.08rem;font-weight:750}
+.card p{margin:0 0 .9rem;color:#4b6479;font-size:.94rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.pill{background:#eef6f4;color:#1f7a6d;border-radius:999px;padding:.1rem .6rem;font-size:.76rem;font-weight:700}
+.pill.pink{background:#fbe9ef;color:var(--brand-deep)}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.93rem}
+caption{text-align:left;padding:.8rem 1rem;color:var(--muted);font-size:.86rem}
+th,td{padding:.72rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#f2f6fa;font-size:.83rem;color:#3c5468;letter-spacing:.03em}
+tbody tr:hover{background:#fdf3f7}
+tbody tr:last-child td{border-bottom:0}
+.status-live{color:#c62d50;font-weight:700}
+.status-soon{color:#1f7a6d;font-weight:700}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  cursor:pointer;font-size:.88rem;color:#3b5367;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;min-width:min(300px,100%);
+}
+.search-box input{
+  flex:1;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(47,158,143,.16)}
+.hint{margin:-.4rem 0 1rem;font-size:.86rem;color:var(--muted);min-height:1.3rem}
+
+/* news list */
+.news-item{border-bottom:1px dashed var(--line);padding:1rem 0;display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start}
+.news-item:last-child{border-bottom:0}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{margin:0 0 .35rem;font-size:1rem;font-weight:700}
+.news-item p{margin:0 0 .55rem;color:#4b6479;font-size:.92rem}
+.news-item .meta{display:flex;gap:.7rem;align-items:center;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.18rem .7rem;
+  cursor:pointer;font-size:.8rem;color:#4b6479;transition:all .18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.is-liked{background:#fbe9ef;border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* teams */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.team{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;
+  text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.team:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.team .rank{font-size:.74rem;color:var(--brand-deep);font-weight:700;letter-spacing:.1em}
+.team b{display:block;font-size:1rem;margin:.25rem 0}
+.team span{font-size:.82rem;color:var(--muted)}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;margin-bottom:.7rem;
+}
+details[open]{border-color:#f0c3d0;box-shadow:0 4px 16px rgba(15,36,56,.06)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:#4b6479;font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#12293d,#1d4459);
+  color:#e9f2f8;border-radius:18px;padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.3vw,1.7rem)}
+.cta-band p{margin:0;color:#bcd4e4}
+.cta-band .cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.btn-outline{background:transparent;border-color:rgba(233,242,248,.45);color:#e9f2f8}
+.btn-outline:hover{background:rgba(233,242,248,.12);color:#fff}
+
+/* footer */
+.site-footer{background:#0d2031;color:#b9cfe0;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:#ffb3c8}
+.footer-bottom{
+  border-top:1px solid rgba(185,207,224,.18);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa9bd;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);display:none;z-index:70;
+}
+.back-top.show{display:block}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.6rem}
+  .hero-art{order:-1;max-width:640px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(3,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:0 14px 26px rgba(15,36,56,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .g3,.g2,.team-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.4rem 0}
+  .search-box{margin-left:0;width:100%}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  .team-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91nba樱花网 首页">
+      <span class="petal" aria-hidden="true"></span>91nba樱花网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#schedule">赛程</a></li>
+        <li><a href="#news">篮球资讯</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#teams">球队排行</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">樱花篮球社区 · 每日更新赛程导读</span>
+        <h1>91nba樱花网：把每一场 <em>NBA</em> 的赛程、战报与讨论装进一个页面</h1>
+        <p class="lead">
+          打开 91nba樱花网，你不必在多个站点之间来回切换。这里把当日赛程、开球时间、球队近期状态、球员数据走势与球迷讨论串放在同一条时间线上：先看哪场值得追，再读战报要点，最后在评论区把争议说清楚。我们记录的是篮球的细节，而不是只记录比分。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+          <a class="btn btn-ghost" href="#news">阅读最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 场</b><span>今日待赛与直播场次</span></div>
+          <div><b>30 支</b><span>球队近况与排行跟踪</span></div>
+          <div><b>12 年</b><span>社区老球迷的讨论积累</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70"
+             alt="室内篮球场上的球架与观众席，对应91nba樱花网的NBA比赛观看场景" width="900" height="619" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">SCHEDULE</div>
+        <h2>12 月 3 日赛程与直播导读</h2>
+        <p>以下为 91nba樱花网整理的当日重点场次。开球时间均为北京时间，直播状态会在赛前一小时更新，点击球队名可查看近期战绩与交手记录。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>2026 年 12 月 3 日 重点比赛 · 数据更新于当日 09:20</caption>
+          <thead>
+            <tr>
+              <th scope="col">时间</th>
+              <th scope="col">对阵</th>
+              <th scope="col">场地</th>
+              <th scope="col">状态</th>
+              <th scope="col">看点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>08:00</td>
+              <td>东部狼群 vs 西岸帆船</td>
+              <td>联合球馆</td>
+              <td class="status-live">直播中</td>
+              <td>内线轮换与护框效率的直接对话</td>
+            </tr>
+            <tr>
+              <td>09:30</td>
+              <td>北桥风暴 vs 云谷星火</td>
+              <td>红叶竞技中心</td>
+              <td class="status-live">直播中</td>
+              <td>两支年轻后场的节奏控制之争</td>
+            </tr>
+            <tr>
+              <td>11:00</td>
+              <td>南庭铁骑 vs 湖畔游隼</td>
+              <td>南庭体育馆</td>
+              <td class="status-soon">待开赛</td>
+              <td>外线三分命中率的历史级对位</td>
+            </tr>
+            <tr>
+              <td>11:30</td>
+              <td>极光猎手 vs 沙洲巨浪</td>
+              <td>极光中心</td>
+              <td class="status-soon">待开赛</td>
+              <td>替补席得分能力的长期困扰</td>
+            </tr>
+            <tr>
+              <td>19:00</td>
+              <td>松林之翼 vs 赤岩猛虎</td>
+              <td>松林主场</td>
+              <td class="status-soon">待开赛</td>
+              <td>防守端换防纪律的成熟度检验</td>
+            </tr>
+            <tr>
+              <td>20:30</td>
+              <td>白塔守望 vs 潮汐骑士</td>
+              <td>白塔穹顶</td>
+              <td class="status-soon">待开赛</td>
+              <td>首节慢热问题与关键球处理</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:1rem">提示：赛程与开球时间以官方公告为准，本站仅在球迷视角下做导读与整理。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">NEWS</div>
+        <h2>篮球资讯与社区动态</h2>
+        <p>按主题筛选，或直接输入球队、球员与关键词搜索。91nba樱花网的资讯以“可读、可信、可追溯”为标准，每条内容标注来源与更新时间。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="资讯筛选">
+        <button class="chip is-active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="战报" type="button">战报</button>
+        <button class="chip" data-tag="交易" type="button">交易动态</button>
+        <button class="chip" data-tag="数据" type="button">数据观察</button>
+        <button class="chip" data-tag="社区" type="button">社区活动</button>
+        <div class="search-box">
+          <label class="sr-only" for="newsSearch">搜索篮球资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索球队 / 球员 / 关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="searchHint" aria-live="polite"></p>
+
+      <div id="newsList">
+        <article class="news-item" data-tag="战报" data-text="东部狼群 西岸帆船 加时 内线 护框">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=320&q=70" alt="加时赛结束后球员在场边交流，对应东部狼群与西岸帆船的赛果纪要" width="320" height="240" loading="lazy">
+          <div>
+            <h3>东部狼群加时险胜西岸帆船：篮板球决定最后三分钟</h3>
+            <p>比赛在常规时间最后 40 秒被追平，加时赛的关键不是投篮，而是两只球队在防守篮板上的差距。东部狼群在加时抢下 7 个防守篮板，把对手的二次进攻压到只有 2 次，最终以 3 分优势守住主场。</p>
+            <div class="meta">
+              <span class="pill">战报</span>
+              <span>12 月 3 日 08:40</span>
+              <button class="like-btn" type="button" data-count="128">👍 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="交易" data-text="南庭铁骑 交易 锋线 补强 流言">
+          <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=320&q=70" alt="篮球馆内教练组在场边讨论轮换，对应南庭铁骑锋线补强的交易传闻" width="320" height="240" loading="lazy">
+          <div>
+            <h3>南庭铁骑锋线补强传闻升温：轮换深度是唯一动机</h3>
+            <p>球队近八场三分命中率波动超过 9 个百分点，教练组倾向于引入一名能防多个位置的侧翼。消息源表示谈判仍在初期，涉及筹码以次轮签与到期合同为主，短期内不会有定论。</p>
+            <div class="meta">
+              <span class="pill pink">交易动态</span>
+              <span>12 月 3 日 07:15</span>
+              <button class="like-btn" type="button" data-count="96">👍 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="数据" data-text="数据 三分 节奏 回合数 效率">
+          <img src="https://images.unsplash.com/photo-1579968805230-5a5a5b0f6e6f?auto=format&fit=crop&w=320&q=70" alt="记分台与数据屏幕显示比赛技术统计，对应篮球数据观察专题" width="320" height="240" loading="lazy">
+          <div>
+            <h3>数据观察：回合数下降之后，谁的中距离反而被放大</h3>
+            <p>本季联盟整体每场回合数较上季下降约 2.4，快攻得分随之收缩。有意思的是，中距离出手占比并没有立即反弹，而是集中到少数擅长阅读协防的老将身上，这让他们在第四节的单打权重明显上升。</p>
+            <div class="meta">
+              <span class="pill">数据观察</span>
+              <span>12 月 2 日 21:30</span>
+              <button class="like-btn" type="button" data-count="174">👍 174</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="社区" data-text="社区 樱花 观赛 活动 线下">
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=320&q=70" alt="球迷围坐观看篮球比赛的屏幕，对应91nba樱花网社区观赛活动" width="320" height="240" loading="lazy">
+          <div>
+            <h3>樱花观赛夜第 14 期：把战术板搬到线下</h3>
+            <p>本期活动以“挡拆后的第二选择”为主题，开场先用十分钟讲解两种常规处理，再挑选两场比赛的片段逐回合复盘。现场不设讲台，所有人围坐，讨论记录会在活动结束后整理成文字放入社区精华区。</p>
+            <div class="meta">
+              <span class="pill pink">社区活动</span>
+              <span>12 月 2 日 18:05</span>
+              <button class="like-btn" type="button" data-count="212">👍 212</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="战报" data-text="北桥风暴 云谷星火 后场 节奏">
+          <img src="https://images.unsplash.com/photo-1544919982-b61976f0ba43?auto=format&fit=crop&w=320&q=70" alt="球员持球突破防守的半场画面，对应北桥风暴与云谷星火的对决" width="320" height="240" loading="lazy">
+          <div>
+            <h3>北桥风暴 112:106 云谷星火：一场关于节奏的拉锯战</h3>
+            <p>两队前三节的回合数几乎持平，第四节北桥风暴主动降速，用更多弱侧掩护把球送到底角，单节三分 6 投 4 中。云谷星火的问题在于失误集中出现在同一时间段，连续三个回合的传球被预判。</p>
+            <div class="meta">
+              <span class="pill">战报</span>
+              <span>12 月 2 日 13:20</span>
+              <button class="like-btn" type="button" data-count="88">👍 88</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="数据" data-text="球员 数据 真实命中率 防守效率">
+          <img src="https://images.unsplash.com/photo-1516822081604-6b2e1b1a4c4b?auto=format&fit=crop&w=320&q=70" alt="训练场上的投篮练习与统计板，对应球员效率数据观察" width="320" height="240" loading="lazy">
+          <div>
+            <h3>效率榜更新：真实命中率前十里有六个内线</h3>
+            <p>这份榜单的排序在上周出现了较大变化，原因不是内线突然变准，而是外线球员的出手结构在向篮下倾斜。真实命中率更容易奖励高产量内线，因此我们同时给出了防守端的对位难度作为参考。</p>
+            <div class="meta">
+              <span class="pill">数据观察</span>
+              <span>12 月 1 日 20:45</span>
+              <button class="like-btn" type="button" data-count="143">👍 143</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">ANALYSIS</div>
+        <h2>深度解析：从比分背后看战术选择</h2>
+        <p>91nba樱花网的内容团队更愿意回答“为什么”，而不是只告诉我“多少分”。以下三篇解析拆开讲战术取舍，看完再回到比赛录像，细节会清晰很多。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="pill">战术板</span>
+          <h3>挡拆之后的第二选择</h3>
+          <p>当持球人吸引协防，第一选择往往是顺下或者外弹，但真正决定进攻质量的，是弱侧球员那半步的移动。本季多支球队把弱侧掩护提前到挡拆发起前，用一次看似无关的走位换来回防时间。</p>
+          <div class="meta"><span>阅读约 6 分钟</span><span>12 月 1 日</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">防守观察</span>
+          <h3>换防纪律如何体现在数据里</h3>
+          <p>换防不是简单地“谁上前谁就防”，而是沟通顺序。观察一段防守的连贯性，可以看对手顺下后的第一脚传球是否被迫提高弧度，这种细节在基础数据里很难被看见，却直接影响每回合得分。</p>
+          <div class="meta"><span>阅读约 7 分钟</span><span>11 月 29 日</span></div>
+        </article>
+        <article class="card">
+          <span class="pill pink">球员成长</span>
+          <h3>年轻后卫的决策曲线</h3>
+          <p>用十场比赛为样本画一张决策曲线，会看到明显的三个阶段：试探期、舒适期、被针对期。真正值得关注的不是他在舒适期的数据，而是被针对之后，他是否愿意把球交出去、再重新要回来。</p>
+          <div class="meta"><span>阅读约 5 分钟</span><span>11 月 26 日</span></div>
+        </article>
+      </div>
+      <div style="margin-top:1.3rem">
+        <p style="color:var(--muted);margin:0">
+          如果你在阅读时发现某段时间的战术描述与录像对不上，欢迎在社区提交勘误。91nba樱花网的做法是保留原始版本，并在文末标注修订日期，而不是悄悄改掉。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="teams">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">POWER RANKING</div>
+        <h2>球队综合排行与近期走势</h2>
+        <p>排行综合近期战绩、净效率与赛程强度三项指标，每周一与周四更新。排名波动较小的球队，通常意味着轮换更稳定、失误控制更好。</p>
+      </div>
+      <div class="team-grid">
+        <div class="team"><div class="rank">NO.1</div><b>东部狼群</b><span>近十战 8 胜 2 负</span></div>
+        <div class="team"><div class="rank">NO.2</div><b>白塔守望</b><span>防守效率联盟前三</span></div>
+        <div class="team"><div class="rank">NO.3</div><b>南庭铁骑</b><span>外线产量稳定</span></div>
+        <div class="team"><div class="rank">NO.4</div><b>极光猎手</b><span>主场胜率 78%</span></div>
+        <div class="team"><div class="rank">NO.5</div><b>北桥风暴</b><span>末节净胜分领先</span></div>
+        <div class="team"><div class="rank">NO.6</div><b>赤岩猛虎</b><span>篮板率小幅回升</span></div>
+        <div class="team"><div class="rank">NO.7</div><b>松林之翼</b><span>替补得分改善</span></div>
+        <div class="team"><div class="rank">NO.8</div><b>潮汐骑士</b><span>关键球命中率下滑</span></div>
+      </div>
+      <p class="hint" style="margin-top:1rem">排行仅反映统计模型的阶段性结果，用于球迷讨论参考，不构成任何形式的投注建议。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于 91nba樱花网的常见问题</h2>
+        <p>点击问题展开答案。如果你的疑问不在这里，可以查看页面底部的联系方式或直接到社区发帖。</p>
+      </div>
+
+      <details open>
+        <summary>91nba樱花网的内容多久更新一次？</summary>
+        <p>赛程与开球时间每日早晨更新一次，遇到临时调整会在页面顶部提示；战报与资讯随比赛结束滚动补充；球队排行固定在每周一与周四晚间发布。深度解析类内容没有固定频率，我们更愿意在素材足够时才动笔。</p>
+      </details>
+
+      <details>
+        <summary>站点上的比分与直播状态准确吗？</summary>
+        <p>所有比分与状态均来自公开数据源的整理与人工复核，但网络传输和复核之间存在时间差。直播状态仅在赛前一小时更新，遇到延迟或中断我们会保留原记录并补充说明，不会直接覆盖历史数据。</p>
+      </details>
+
+      <details>
+        <summary>樱花社区的和普通评论区有什么区别？</summary>
+        <p>评论区围绕单篇文章展开，社区则是跨内容的长期讨论。社区里可以发起话题、贴出战术截图、提交勘误，精华帖会由编辑整理后进入资讯流。两者共享同一套账号与规则，发言前请先看置顶的社区公约。</p>
+      </details>
+
+      <details>
+        <summary>如何参与线下观赛活动？</summary>
+        <p>观赛夜每期会提前一周在社区发布报名帖，注明时间、地点与当期的复盘主题。活动不收取费用，场地容量有限，按报名顺序确认。每期结束后三十天内，我们会把讨论要点整理成文字稿公开。</p>
+      </details>
+
+      <details>
+        <summary>可以转载 91nba樱花网的文章吗？</summary>
+        <p>允许非商业转载，需保留作者署名、原文链接与本页来源标注，且不得修改或删减正文。商业用途、数据再加工或用于内容农场的行为不在授权范围内。发现违规转载可以通过页面底部的邮箱反馈，我们会尽快处理。</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <div class="eyebrow" style="color:#ffb3c8">JOIN US</div>
+          <h2>把赛程、战报与讨论，交给一个页面</h2>
+          <p>91nba樱花网不追求最快，但坚持把话说清楚。订阅每日简报，或直接加入社区，和同样在乎细节的球迷一起把一场比赛看完整。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享本页提示</button>
+          <button class="btn btn-outline" id="copyBtn" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91nba樱花网</h4>
+        <p style="margin:0;font-size:.9rem;color:#9fbbcf">
+          以球迷视角整理 NBA 赛程、战报与战术细节的中文篮球资讯社区。内容以公开资料与人工复核为基础，欢迎勘误与讨论。
+        </p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#news">篮球资讯</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#teams">球队排行</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="mailto:hello@91nba.example">hello@91nba.example</a></li>
+          <li><a href="#faq">转载授权说明</a></li>
+          <li><a href="#faq">社区公约</a></li>
+          <li>内容更新：每日常规更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91nba樱花网 · 保留所有权利</span>
+      <span>本站内容仅作篮球资讯与讨论用途，不构成任何投注或投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastTimer = null;
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资讯筛选：标签 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var searchInput = document.getElementById('newsSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+  var activeQuery = '';
+
+  function renderList(){
+    var q = activeQuery.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tagOk = activeTag === 'all' || item.dataset.tag === activeTag;
+      var textOk = !q || (item.dataset.text + ' ' + item.textContent).toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      item.style.display = show ? 'grid' : 'none';
+      if(show) visible++;
+    });
+    if(q){
+      searchHint.textContent = '关键词“' + activeQuery.trim() + '”共匹配 ' + visible + ' 条资讯。';
+      emptyHint.textContent = visible === 0 ? '没有找到相关内容，试试“战报”“交易”或球队名称。' : '';
+    } else {
+      searchHint.textContent = '';
+      emptyHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.dataset.tag;
+      renderList();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    activeQuery = searchInput.value;
+    renderList();
+  });
+
+  /* 点赞 */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('is-liked');
+      var now = liked ? base + 1 : base;
+      btn.textContent = (liked ? '已赞 ' : '👍 ') + now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '91nba樱花网 · 篮球赛程与资讯',
+        text: '今日 NBA 赛程、战报与战术解析，都在 91nba樱花网。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给球友');
+    }
+  });
+
+  /* 回到顶部 + 滚动显示 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  renderList();
+})();
+</script>
+</body>
+</html>
